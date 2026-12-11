@@ -48,7 +48,7 @@ def carregar_lista():
     CACHE["dados"] = grupos
     return grupos
 
-@app.route("/msx/start.json")
+@app.route("/start.json")
 def start():
     base_url = request.host_url.rstrip("/")
     return jsonify({
